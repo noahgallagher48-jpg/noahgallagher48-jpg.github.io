@@ -60,6 +60,57 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.abba-photo.com/prints/</loc>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/balanced-rock.webp</image:loc>
+      <image:caption>Stars fill a violet sky behind the silhouette of Balanced Rock.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/jordan-pond.webp</image:loc>
+      <image:caption>Rounded boulders and distant hills reflected in Jordan Pond.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/rainier.webp</image:loc>
+      <image:caption>Pink evening light on Mount Rainier above dark slopes.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/vik.webp</image:loc>
+      <image:caption>Black sea stacks with a narrow strip of bright ocean behind them.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/godafoss.webp</image:loc>
+      <image:caption>Low sunlight touches the rim of a broad Icelandic waterfall.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/canyonlands.webp</image:loc>
+      <image:caption>An unbroken panorama of eroded canyons and ridges.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/rainier-stars.webp</image:loc>
+      <image:caption>A sweep of stars over the dark profile of Mount Rainier.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/forest-floor.webp</image:loc>
+      <image:caption>A red leaf rests among sunlit roots on the forest floor.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/a-clearing-storm.webp</image:loc>
+      <image:caption>A rainbow arcs over a weathered barn as a storm clears.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/moon-sangre.webp</image:loc>
+      <image:caption>A nearly full moon above a snow-covered mountain ridge.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/rifle-falls.webp</image:loc>
+      <image:caption>Water descends from limestone cliffs into a blue-gray winter stream.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.abba-photo.com/prints/images/mesa-arch.webp</image:loc>
+      <image:caption>The sunrise lights the underside of a stone arch over Canyonlands.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.abba-photo.com/services/includes/</loc>
   </url>
   <url>
