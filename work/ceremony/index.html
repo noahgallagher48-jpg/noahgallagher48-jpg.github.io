@@ -66,16 +66,17 @@ footer a{color:var(--moon)}
 nav .links{display:flex;flex-wrap:wrap;gap:4px 14px}
 nav .links a{margin-left:0;font-size:10.5px;letter-spacing:.13em}}
 a{color:var(--emberHi,#F2BA6B)}a:visited{color:var(--emberHi,#F2BA6B)}
+nav{transition:background .25s ease}nav.solid{background:rgba(7,18,25,.95);mix-blend-mode:normal;box-shadow:0 1px 0 rgba(237,242,239,.1)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #E39A3B;outline-offset:3px}
 </style></head><body>
 <nav><a class=brand href="/">ABBA PHOTO</a>
- <span class=links><a href="/">Home</a><a href="/services/">Services</a><a href="/about/">About</a><a href="/services/#write">Contact</a><a class=ntg href="https://ntgconsultingllc.com" title="NTG Consulting: AI training and courses for nonprofits">NTG Consulting · AI training</a></span></nav>
+ <span class=links><a href="/">Home</a><a href="/services/">Services</a><a href="/prints/">Prints</a><a href="/about/">About</a><a href="/services/#write">Contact</a><a class=ntg href="https://ntgconsultingllc.com" title="NTG Consulting: AI training and courses for nonprofits">NTG Consulting · AI training</a></span></nav>
 
 <header class=show id=show>
-  <img class=on data-cap="The tipi at dusk." src="https://www.abba-photo.com/ceremony-is-medicine/img/NKatzWeb2-22.jpg" alt="Ceremony Is Medicine with Naomi Katz">
-  <img src="https://www.abba-photo.com/ceremony-is-medicine/img/NKatzWeb2-16.jpg" alt="Ceremony Is Medicine with Naomi Katz">
-  <img src="https://www.abba-photo.com/ceremony-is-medicine/img/NKatzWeb2-19.jpg" alt="Ceremony Is Medicine with Naomi Katz">
-  <img src="https://www.abba-photo.com/ceremony-is-medicine/img/NKatzWeb2-12.jpg" alt="Ceremony Is Medicine with Naomi Katz">
-  <img src="https://www.abba-photo.com/ceremony-is-medicine/img/NKatzWeb2-10.jpg" alt="Ceremony Is Medicine with Naomi Katz">
+  <img fetchpriority=high class=on data-cap="The tipi at dusk." src="https://www.abba-photo.com/ceremony-is-medicine/img/NKatzWeb2-22.jpg" alt="Ceremony Is Medicine with Naomi Katz">
+  <img data-src="https://www.abba-photo.com/ceremony-is-medicine/img/NKatzWeb2-16.jpg" alt="Ceremony Is Medicine with Naomi Katz">
+  <img data-src="https://www.abba-photo.com/ceremony-is-medicine/img/NKatzWeb2-19.jpg" alt="Ceremony Is Medicine with Naomi Katz">
+  <img data-src="https://www.abba-photo.com/ceremony-is-medicine/img/NKatzWeb2-12.jpg" alt="Ceremony Is Medicine with Naomi Katz">
+  <img data-src="https://www.abba-photo.com/ceremony-is-medicine/img/NKatzWeb2-10.jpg" alt="Ceremony Is Medicine with Naomi Katz">
   <div class=veil></div>
   <button type=button class=pause id=showPause aria-label="Pause slideshow">⏸</button>
   <div class=say>
@@ -127,8 +128,10 @@ a{color:var(--emberHi,#F2BA6B)}a:visited{color:var(--emberHi,#F2BA6B)}
 var imgs=document.querySelectorAll('#show img'),cap=document.querySelector('#show .cap'),
   btn=document.getElementById('showPause'),i=0,timer=null,
   reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-function advance(){imgs[i].classList.remove('on');i=(i+1)%imgs.length;
-  imgs[i].classList.add('on');if(cap)cap.textContent=imgs[i].dataset.cap||imgs[i].alt;}
+function load(im){if(!im)return;if(im.dataset.srcset){im.srcset=im.dataset.srcset;im.removeAttribute("data-srcset");}if(im.dataset.src){im.src=im.dataset.src;im.removeAttribute("data-src");}}
+load(imgs[1]);
+function advance(){var n=(i+1)%imgs.length;if(!imgs[n].complete||!imgs[n].naturalWidth){load(imgs[n]);return;}
+  imgs[i].classList.remove('on');i=n;imgs[i].classList.add('on');if(cap)cap.textContent=imgs[i].dataset.cap||imgs[i].alt;load(imgs[(i+1)%imgs.length]);}
 function play(){if(timer)return;timer=setInterval(advance,4600);
   if(btn){btn.textContent='⏸';btn.setAttribute('aria-label','Pause slideshow');}}
 function pause(){clearInterval(timer);timer=null;
@@ -138,4 +141,5 @@ if(!reduce)play();else if(btn){btn.textContent='▶';btn.setAttribute('aria-labe
 })();
 </script>
 <script data-goatcounter="https://abba-photo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>(function(){var n=document.querySelector("nav");if(!n)return;function s(){n.classList.toggle("solid",window.scrollY>24)}s();window.addEventListener("scroll",s,{passive:true});})();</script>
 </body></html>

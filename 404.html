@@ -36,10 +36,11 @@ footer a{color:var(--moon)}
 @media (max-width:640px){nav{flex-wrap:wrap;padding:12px 14px;row-gap:4px}
 nav .links{display:flex;flex-wrap:wrap;gap:4px 14px}
 nav .links a{margin-left:0;font-size:10.5px;letter-spacing:.13em}}
+nav{transition:background .25s ease}nav.solid{background:rgba(7,18,25,.95);mix-blend-mode:normal;box-shadow:0 1px 0 rgba(237,242,239,.1)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #E39A3B;outline-offset:3px}
 </style>
 </head><body>
 <nav><a class=brand href="/">ABBA PHOTO</a>
- <span class=links><a href="/">Home</a><a href="/services/">Services</a><a href="/about/">About</a><a href="/services/#write">Contact</a><a class=ntg href="https://ntgconsultingllc.com" title="NTG Consulting: AI training and courses for nonprofits">NTG Consulting · AI training</a></span></nav>
+ <span class=links><a href="/">Home</a><a href="/services/">Services</a><a href="/prints/">Prints</a><a href="/about/">About</a><a href="/services/#write">Contact</a><a class=ntg href="https://ntgconsultingllc.com" title="NTG Consulting: AI training and courses for nonprofits">NTG Consulting · AI training</a></span></nav>
 <header style="padding:140px 28px 40px;max-width:860px;margin:0 auto">
 <p class=k style="font-family:Futura,Avenir,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ember)">Abba Photo</p>
 <h1 style="font-size:clamp(28px,4.5vw,44px);line-height:1.15;margin:14px 0 18px;color:var(--moon)">That page is not here.</h1>
@@ -47,4 +48,5 @@ nav .links a{margin-left:0;font-size:10.5px;letter-spacing:.13em}}
 <p style="margin-top:26px"><a href="/" style="color:var(--emberHi)">Home</a> &nbsp;·&nbsp; <a href="/services/" style="color:var(--emberHi)">Services</a> &nbsp;·&nbsp; <a href="/services/#write" style="color:var(--emberHi)">Write to Noah</a></p>
 </header>
 <script data-goatcounter="https://abba-photo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>(function(){var n=document.querySelector("nav");if(!n)return;function s(){n.classList.toggle("solid",window.scrollY>24)}s();window.addEventListener("scroll",s,{passive:true});})();</script>
 </body></html>
