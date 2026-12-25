@@ -49,6 +49,7 @@ nav .links a.ntg:hover,nav .links a.ntg:focus{background:var(--ember);color:var(
 .grid .sub{color:var(--smoke);font-size:14px;margin-bottom:26px}
 .cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
 .cells img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.cells img.tall{grid-row:span 2;aspect-ratio:auto;height:100%;align-self:stretch;object-position:100% 50%}
 .dlv{background:var(--sky);padding:76px 28px}
 .dlv .in{max-width:820px;margin:0 auto}
 .dlv dl{margin-top:26px}
@@ -89,7 +90,6 @@ html{scroll-padding-top:76px}@media (max-width:640px){html{scroll-padding-top:11
 <header class=show id=show>
   <img fetchpriority=high class=on data-cap="Two hours past lights-out." src="https://www.abba-photo.com/camp-kingswood/img/present/Kwood827-145.jpg" srcset="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-145.jpg 900w, https://www.abba-photo.com/camp-kingswood/img/present/Kwood827-145.jpg 2560w" sizes="100vw" alt="Camp Kingswood">
   <img data-src="https://www.abba-photo.com/camp-kingswood/img/present/Kwood827-122.jpg" data-srcset="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-122.jpg 900w, https://www.abba-photo.com/camp-kingswood/img/present/Kwood827-122.jpg 2560w" sizes="100vw" alt="Camp Kingswood">
-  <img data-src="https://www.abba-photo.com/camp-kingswood/img/present/Kwood827-190.jpg" data-srcset="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-190.jpg 900w, https://www.abba-photo.com/camp-kingswood/img/present/Kwood827-190.jpg 2560w" sizes="100vw" alt="Camp Kingswood">
   <img data-src="https://www.abba-photo.com/camp-kingswood/img/present/Kwood827-47.jpg" data-srcset="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-47.jpg 900w, https://www.abba-photo.com/camp-kingswood/img/present/Kwood827-47.jpg 2560w" sizes="100vw" alt="The waterfront at Camp Kingswood, Maine: the dock and the slide in afternoon light">
   <div class=veil></div>
   <button type=button class=pause id=showPause aria-label="Pause slideshow">⏸</button>
@@ -112,6 +112,7 @@ html{scroll-padding-top:76px}@media (max-width:640px){html{scroll-padding-top:11
       <img loading=lazy src="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-27.jpg" alt="A photograph from the residency at Camp Kingswood, Bridgton, Maine">
       <img loading=lazy src="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-201.jpg" alt="Camp Kingswood, Bridgton, Maine">
       <img loading=lazy src="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-212.jpg" alt="A photograph from the residency at Camp Kingswood, Bridgton, Maine">
+      <img loading=lazy class=tall src="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-190.jpg" alt="Camp Kingswood">
       <img loading=lazy src="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-168.jpg" alt="Camp Kingswood, Bridgton, Maine">
       <img loading=lazy src="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-69.jpg" alt="A photograph from the residency at Camp Kingswood, Bridgton, Maine">
       <img loading=lazy src="https://www.abba-photo.com/camp-kingswood/img/thumb/Kwood827-235.jpg" alt="Camp Kingswood, Bridgton, Maine">
