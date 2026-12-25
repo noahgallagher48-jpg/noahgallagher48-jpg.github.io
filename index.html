@@ -91,8 +91,9 @@ padding:13px 24px;border-radius:3px;text-decoration:none}
 nav .brand,nav .links a{text-shadow:0 1px 8px rgba(0,0,0,.55),0 0 2px rgba(0,0,0,.4)}
 .hero h1.doors .sep{display:block;width:72px;height:1px;background:rgba(243,237,224,.6);margin:16px auto}
 nav{transition:background .25s ease}nav.solid{background:rgba(7,18,25,.95);mix-blend-mode:normal;box-shadow:0 1px 0 rgba(237,242,239,.1)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #E39A3B;outline-offset:3px}
+html{scroll-padding-top:76px}@media (max-width:640px){html{scroll-padding-top:112px}}@media (max-width:640px){.hero .pause{top:112px}}
 </style></head><body>
-<nav><a class=brand href="/">ABBA PHOTO</a>
+<nav><a class=brand href="#">ABBA PHOTO</a>
  <span class=links><a href="/">Home</a><a href="/services/">Services</a><a href="/prints/">Prints</a><a href="/about/">About</a><a href="/services/#write">Contact</a><a class=ntg href="https://ntgconsultingllc.com" title="NTG Consulting: AI training and courses for nonprofits">NTG Consulting · AI training</a></span></nav>
 
 <header class=hero id=hero>
@@ -192,8 +193,10 @@ caps=["The Milky Way over the basketball court. Sedalia, Colorado.",
 "High summer on the waterfront. Bridgton, Maine."],i=0;
 function load(im){if(!im)return;if(im.dataset.srcset){im.srcset=im.dataset.srcset;im.removeAttribute("data-srcset");}if(im.dataset.src){im.src=im.dataset.src;im.removeAttribute("data-src");}}
 load(hs[1]);
-function advance(){var n=(i+1)%hs.length;if(!hs[n].complete||!hs[n].naturalWidth){load(hs[n]);return;}
-hs[i].classList.remove('on');i=n;hs[i].classList.add('on');cap.textContent=caps[i]||'';load(hs[(i+1)%hs.length]);}
+var waits=0;
+function advance(){for(var k=1;k<hs.length;k++){var n=(i+k)%hs.length,im=hs[n];load(im);
+if(im.complete&&im.naturalWidth){hs[i].classList.remove('on');i=n;im.classList.add('on');cap.textContent=caps[i]||'';waits=0;load(hs[(i+1)%hs.length]);return;}
+if(!im.complete){if(waits<1){waits++;return;}waits=0;}}}
 function play(){if(timer)return;timer=setInterval(advance,6500);
 if(btn){btn.textContent='⏸';btn.setAttribute('aria-label','Pause slideshow');}}
 function pause(){clearInterval(timer);timer=null;

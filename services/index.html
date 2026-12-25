@@ -147,6 +147,7 @@ nav .brand,nav .links a{text-shadow:0 1px 8px rgba(0,0,0,.55),0 0 2px rgba(0,0,0
 .wf button{border:0;cursor:pointer;font-family:Futura,Avenir,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase}
 .wf .wfok{color:var(--emberHi);margin-top:10px}
 nav{transition:background .25s ease}nav.solid{background:rgba(7,18,25,.95);mix-blend-mode:normal;box-shadow:0 1px 0 rgba(237,242,239,.1)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #E39A3B;outline-offset:3px}
+html{scroll-padding-top:76px}@media (max-width:640px){html{scroll-padding-top:112px}}.wf input:focus-visible,.wf textarea:focus-visible{outline:2px solid #E39A3B;outline-offset:2px}.hail a:visited{color:#071219}
 </style></head><body>
 <nav><a class=brand href="/">ABBA PHOTO</a>
  <span class=links><a href="/">Home</a><a href="/services/">Services</a><a href="/prints/">Prints</a><a href="/about/">About</a><a href="/services/#write">Contact</a><a class=ntg href="https://ntgconsultingllc.com" title="NTG Consulting: AI training and courses for nonprofits">NTG Consulting · AI training</a></span></nav>
@@ -249,7 +250,7 @@ nav{transition:background .25s ease}nav.solid{background:rgba(7,18,25,.95);mix-b
     <h2>Write to me</h2>
     <p>Tell me about your work and your place. I will tell you where the gap is
     and the smallest sensible next step. It comes straight to me.</p>
-    <form id=wf class=wf>
+    <form id=wf class=wf method="post" action="https://api.web3forms.com/submit">
       <input type="hidden" name="access_key" value="b3bc124c-7812-4c4e-8fce-6ea6b9d1c5a2">
       <input type="hidden" name="subject" value="Website: a message from the services page">
       <input type="hidden" name="from_name" value="abba-photo.com">
@@ -258,7 +259,7 @@ nav{transition:background .25s ease}nav.solid{background:rgba(7,18,25,.95);mix-b
       <label>Your email<input type="email" name="email" required autocomplete="email"></label>
       <label>Your work and your place<textarea name="message" rows="4" required></textarea></label>
       <p><button type=submit class=cta data-goatcounter-click="services-form-send">Send</button></p>
-      <p class=wfok id=wfok hidden>Sent. I read these myself and answer within a day.</p>
+      <p class=wfok id=wfok role=status hidden>Sent. I read these myself and answer within a day.</p>
     </form>
     <p class=albnote>Or email <a href="mailto:noah@abba-photo.com">noah@abba-photo.com</a>.</p>
   </div>
