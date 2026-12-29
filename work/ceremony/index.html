@@ -143,6 +143,7 @@ if(btn)btn.addEventListener('click',function(){timer?pause():play();});
 if(!reduce)play();else if(btn){btn.textContent='▶';btn.setAttribute('aria-label','Play slideshow');}
 })();
 </script>
+<script>window.goatcounter = { path: function (p) { return location.host + p.split(/[?#]/)[0]; }, referrer: function (r) { try { var u = new URL(r); return u.origin + u.pathname; } catch (_) { return ""; } } };</script>
 <script data-goatcounter="https://abba-photo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>(function(){var n=document.querySelector("nav");if(!n)return;function s(){n.classList.toggle("solid",window.scrollY>24)}s();window.addEventListener("scroll",s,{passive:true});})();</script>
 </body></html>

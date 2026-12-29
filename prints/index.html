@@ -60,7 +60,7 @@
 <script src="store.js" defer></script>
 <script id="site-analytics-config">
 window.goatcounter = {
-  path: function (p) { return p.split(/[?#]/)[0]; },
+  path: function (p) { return location.host + p.split(/[?#]/)[0]; },
   referrer: function (r) {
     try { var u = new URL(r); return u.origin + u.pathname; }
     catch (_) { return ''; }
